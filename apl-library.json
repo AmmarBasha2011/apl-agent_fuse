@@ -1,0 +1,20 @@
+{
+  "name": "agent_fuse",
+  "package": "agent-fuse",
+  "version": "1.0.0",
+  "title": "مكتبة agent_fuse — مكتبة agent_fuse للغة APL للغة APL",
+  "description": "مكتبة agent_fuse للغة APL. كلمات عربية للغة APL تلف حزمة agent_fuse.",
+  "entry": "agent_fuse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agent-fuse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agent_fuse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agent_fuse"
+}
